@@ -31,7 +31,7 @@ export default function Applications({ onOpen }: { onOpen: (id: string) => void 
                 <Box>
                   <Typography variant="h6">{a.name}</Typography>
                   <Typography variant="body2" color="text.secondary">
-                    {a.city} · {a.storeType} · avg Paytm QR {inr(a.meanQr)}/day · {a.activeDailyLoans} other daily loans
+                    {a.city} · {a.storeType} · avg Paytm QR {inr(a.meanQr)}/day · {a.activeDailyLoans} other daily loan{a.activeDailyLoans === 1 ? "" : "s"}
                   </Typography>
                 </Box>
                 <DecisionChip d={a.limit.decision} />

@@ -39,7 +39,7 @@ Post-processing, evaluated on held-out merchants (`studies.py forecast`):
 
 Results (held-out):
 - **Ranking:** ROC-AUC 0.834, PR-AUC 0.173, against a base rate of 1.9%.
-- **Model or missed instalment:** 56% of defaults flagged ≥ 14 days early, median lead 29 days, 3.1 alerts per 100 loans per month.
+- **Model or missed instalment:** 56% of defaults flagged ≥ 14 days early, median lead 29 days, 3.2 alerts per 100 loans per month.
 - **Missed-instalment rule alone:** 52% flagged, 22 days lead, 1.8 alerts per 100 loans per month.
 - **Income-driven defaults:** median lead 30 days for the model vs 20 for the rule. Strategic defaults give no income signal; the model cannot see them coming.
 - **Calibration by band:** the share defaulting within 90 days is 0.9% (Low), 6.8% (Medium) and 26% (High). The score ranks risk; it is not a probability of default. A lender must calibrate it on real outcomes.

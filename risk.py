@@ -249,8 +249,14 @@ def score(df, booster, ref):
 
 def finish(df, ref):
     """raw model output → 0–100 score, signal type, policy caps, band."""
-    df["score"] = to_score(df.raw.to_numpy(), ref)
+    df["score"] = np.round(to_score(df.raw.to_numpy(), ref))   # whole numbers, so the shown score matches its band
     df["signal"] = signal_type(df)
+    # Sticky decline: once a fall is confirmed as a decline (smaller bills), a later steady-bill reading doesn't
+    # relabel it a channel shift while income is still down; only AA data or a recovery clears it.
+    order = df.sort_values(["merchant_id", "t"]).index
+    seen = df.loc[order, "signal"].eq("decline").groupby(df.loc[order, "merchant_id"]).cummax()
+    down = (df.r28_pre <= 1 - C.SIGNAL_DROP) | (df.r7_28 * df.r28_pre <= 1 - C.SIGNAL_DROP)
+    df.loc[seen[seen].index.intersection(df.index[(df.signal == "channel_shift") & down]), "signal"] = "decline"
     # Policy layer (§6.7): an unverified channel shift with repayments on time is a Medium (request AA),
     # never High; total income confirmed stable by AA goes back to Low.
     df.loc[df.signal == "channel_shift", "score"] = df.loc[df.signal == "channel_shift", "score"].clip(

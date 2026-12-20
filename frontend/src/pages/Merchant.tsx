@@ -77,13 +77,15 @@ export default function Merchant({ id }: { id: string }) {
             <Box sx={{ minWidth: 220 }}>
               <Typography variant="h5">{b.merchant.name}</Typography>
               <Typography variant="body2" color="text.secondary">
-                {b.merchant.city} · {b.merchant.storeType} · {b.scenarioLabel}
+                {b.merchant.city} · {b.merchant.storeType}{id === 'M0000' && ` · ${b.scenarioLabel}`}
               </Typography>
             </Box>
-            <ToggleButtonGroup size="small" exclusive color="primary" value={custom ? null : scenario}
-              onChange={(_, v: Scenario | null) => v && pick(v)}>
-              {SCENARIOS.map(([k, l]) => <ToggleButton key={k} value={k}>{l}</ToggleButton>)}
-            </ToggleButtonGroup>
+            {id === 'M0000' && (   // scripted futures exist only for the demo merchant
+              <ToggleButtonGroup size="small" exclusive color="primary" value={custom ? null : scenario}
+                onChange={(_, v: Scenario | null) => v && pick(v)}>
+                {SCENARIOS.map(([k, l]) => <ToggleButton key={k} value={k}>{l}</ToggleButton>)}
+              </ToggleButtonGroup>
+            )}
             {custom && <Chip color="primary" label="Custom" />}
             {id === 'M0000' && <Button size="small" variant="outlined" onClick={() => setShockOpen(true)}>Custom shock (live)</Button>}
             <Box sx={{ flex: 1 }} />

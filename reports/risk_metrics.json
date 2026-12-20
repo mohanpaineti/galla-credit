@@ -9,7 +9,7 @@
     "defaults": 90,
     "flagged_ge14": 0.4888888888888889,
     "median_lead_days": 28.0,
-    "alerts_per_100_per_month": 2.8552766632453115
+    "alerts_per_100_per_month": 2.967248297098069
   },
   "rule_missed_instalment": {
     "defaults": 90,
@@ -22,20 +22,20 @@
     "defaults": 90,
     "flagged_ge14": 0.4666666666666667,
     "median_lead_days": 21.5,
-    "alerts_per_100_per_month": 1.8475319585704957
+    "alerts_per_100_per_month": 1.875524867033685
   },
   "model_or_rule": {
     "defaults": 90,
     "flagged_ge14": 0.5555555555555556,
     "median_lead_days": 29.0,
-    "alerts_per_100_per_month": 3.0792199309508264
+    "alerts_per_100_per_month": 3.1911915648035833
   },
   "income_driven": {
     "model": {
       "defaults": 64,
       "flagged_ge14": 0.515625,
       "median_lead_days": 30.0,
-      "alerts_per_100_per_month": 20.18527547537786
+      "alerts_per_100_per_month": 21.06289614822038
     },
     "rule_missed_instalment": {
       "defaults": 64,
@@ -53,19 +53,19 @@
   },
   "signal_vs_archetype": {
     "channel_shift": {
-      "channel_shift": 701,
-      "decline": 20,
+      "channel_shift": 636,
+      "decline": 18,
       "decline_shift": 17,
       "seasonal": 68,
-      "stable": 10,
+      "stable": 8,
       "strategic": 0
     },
     "decline": {
-      "channel_shift": 52,
-      "decline": 672,
+      "channel_shift": 117,
+      "decline": 674,
       "decline_shift": 280,
       "seasonal": 73,
-      "stable": 136,
+      "stable": 138,
       "strategic": 43
     },
     "resolved_aa": {

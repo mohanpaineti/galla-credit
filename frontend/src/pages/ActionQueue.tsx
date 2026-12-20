@@ -38,7 +38,8 @@ export default function ActionQueue({ onOpen }: { onOpen: (id: string) => void }
         <Grid size={{ xs: 12, md: 4 }}><Kpi label="Alerts per 100 merchants / month" value={alerts} hint="portfolio backtest (synthetic)" /></Grid>
       </Grid>
       <Card>
-        <DataGrid rows={rows} columns={cols} autoHeight hideFooter disableRowSelectionOnClick getRowHeight={() => 'auto'}
+        <DataGrid rows={rows} columns={cols} autoHeight disableRowSelectionOnClick getRowHeight={() => 'auto'}
+          pageSizeOptions={[25, 50, 100]} initialState={{ pagination: { paginationModel: { pageSize: 25 } } }}
           onRowClick={(p) => onOpen(String(p.id))} sx={{ border: 0, '& .MuiDataGrid-row': { cursor: 'pointer' }, '& .MuiDataGrid-cell': { py: 1, whiteSpace: 'normal', display: 'flex', alignItems: 'center' } }} />
       </Card>
     </>
