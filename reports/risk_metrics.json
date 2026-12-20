@@ -9,7 +9,7 @@
     "defaults": 90,
     "flagged_ge14": 0.4888888888888889,
     "median_lead_days": 28.0,
-    "alerts_per_100_per_month": 2.967248297098069
+    "alerts_per_100_per_month": 2.883269571708501
   },
   "rule_missed_instalment": {
     "defaults": 90,
@@ -22,20 +22,20 @@
     "defaults": 90,
     "flagged_ge14": 0.4666666666666667,
     "median_lead_days": 21.5,
-    "alerts_per_100_per_month": 1.875524867033685
+    "alerts_per_100_per_month": 1.8475319585704957
   },
   "model_or_rule": {
     "defaults": 90,
     "flagged_ge14": 0.5555555555555556,
     "median_lead_days": 29.0,
-    "alerts_per_100_per_month": 3.1911915648035833
+    "alerts_per_100_per_month": 3.1072128394140157
   },
   "income_driven": {
     "model": {
       "defaults": 64,
       "flagged_ge14": 0.515625,
       "median_lead_days": 30.0,
-      "alerts_per_100_per_month": 21.06289614822038
+      "alerts_per_100_per_month": 20.18527547537786
     },
     "rule_missed_instalment": {
       "defaults": 64,

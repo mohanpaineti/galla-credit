@@ -249,7 +249,7 @@ def score(df, booster, ref):
 
 def finish(df, ref):
     """raw model output → 0–100 score, signal type, policy caps, band."""
-    df["score"] = np.round(to_score(df.raw.to_numpy(), ref))   # whole numbers, so the shown score matches its band
+    df["score"] = np.floor(to_score(df.raw.to_numpy(), ref))   # whole numbers (down), so the shown score matches its band
     df["signal"] = signal_type(df)
     # Sticky decline: once a fall is confirmed as a decline (smaller bills), a later steady-bill reading doesn't
     # relabel it a channel shift while income is still down; only AA data or a recovery clears it.

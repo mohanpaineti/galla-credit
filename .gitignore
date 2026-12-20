@@ -8,3 +8,5 @@ frontend/dist/
 ._*
 logs/
 video-toolkit/
+dist-static/
+.vercel/
