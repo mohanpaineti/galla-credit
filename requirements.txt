@@ -1,0 +1,10 @@
+timesfm[torch]==3.0.2
+lightgbm
+shap
+pandas
+pyarrow
+numpy
+scikit-learn
+fastapi
+uvicorn
+pillow

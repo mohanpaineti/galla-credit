@@ -1,0 +1,90 @@
+{
+  "train_snapshots": 52451,
+  "test_snapshots": 15310,
+  "base_rate_performing": 0.019238476953907815,
+  "roc_auc_performing": 0.8344377658205817,
+  "pr_auc_performing": 0.17324996836064416,
+  "roc_auc_all": 0.9105988116546404,
+  "model": {
+    "defaults": 90,
+    "flagged_ge14": 0.4888888888888889,
+    "median_lead_days": 28.0,
+    "alerts_per_100_per_month": 2.8552766632453115
+  },
+  "rule_missed_instalment": {
+    "defaults": 90,
+    "flagged_ge14": 0.5222222222222223,
+    "median_lead_days": 22.0,
+    "alerts_per_100_per_month": 1.8475319585704957
+  },
+  "model_at_rule_volume": {
+    "score_threshold": 93,
+    "defaults": 90,
+    "flagged_ge14": 0.4666666666666667,
+    "median_lead_days": 21.5,
+    "alerts_per_100_per_month": 1.8475319585704957
+  },
+  "model_or_rule": {
+    "defaults": 90,
+    "flagged_ge14": 0.5555555555555556,
+    "median_lead_days": 29.0,
+    "alerts_per_100_per_month": 3.0792199309508264
+  },
+  "income_driven": {
+    "model": {
+      "defaults": 64,
+      "flagged_ge14": 0.515625,
+      "median_lead_days": 30.0,
+      "alerts_per_100_per_month": 20.18527547537786
+    },
+    "rule_missed_instalment": {
+      "defaults": 64,
+      "flagged_ge14": 0.46875,
+      "median_lead_days": 20.0,
+      "alerts_per_100_per_month": 11.116528522671866
+    }
+  },
+  "flagged_ge14_by_archetype": {
+    "decline": 0.604,
+    "decline_shift": 0.625,
+    "seasonal": 0.5,
+    "stable": 0.5,
+    "strategic": 0.389
+  },
+  "signal_vs_archetype": {
+    "channel_shift": {
+      "channel_shift": 701,
+      "decline": 20,
+      "decline_shift": 17,
+      "seasonal": 68,
+      "stable": 10,
+      "strategic": 0
+    },
+    "decline": {
+      "channel_shift": 52,
+      "decline": 672,
+      "decline_shift": 280,
+      "seasonal": 73,
+      "stable": 136,
+      "strategic": 43
+    },
+    "resolved_aa": {
+      "channel_shift": 254,
+      "decline": 0,
+      "decline_shift": 0,
+      "seasonal": 77,
+      "stable": 17,
+      "strategic": 32
+    },
+    "seasonal": {
+      "channel_shift": 0,
+      "decline": 0,
+      "decline_shift": 0,
+      "seasonal": 132,
+      "stable": 3,
+      "strategic": 0
+    }
+  },
+  "train_snapshots_per_fold": 26225,
+  "source": "timesfm"
+}
