@@ -23,6 +23,7 @@ step "offline backup data + frontend build"   # client.ts falls back to frontend
 for f in applications merchants portfolio ramesh_base ramesh_seasonal ramesh_decline ramesh_switch ramesh_switch_aa; do
   cp "data/api/$f.json" "frontend/src/mock/$f.json"
 done
+rm -rf frontend/public/data && cp -R data/api frontend/public/data   # committed snapshot: Vercel builds the static demo from it
 (cd frontend && npm run build >/dev/null) && echo "frontend built"
 step "self-checks";       $PY loan.py >/dev/null && echo "loan.py ok"
 echo; echo "done $(date +%H:%M:%S)"

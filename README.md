@@ -7,7 +7,7 @@
 <p align="center">
   Built for the Paytm AI Hackathon · TimesFM 2.5 · LightGBM · FastAPI · React + Material UI
   <br>
-  <b><a href="__DEMO_URL__">Live demo</a></b> (static build, synthetic data)
+  <b><a href="https://galla-credit.vercel.app">Live demo</a></b> (static build, synthetic data)
 </p>
 
 ---
@@ -125,10 +125,12 @@ cd frontend && npm run dev
 
 ### Static demo build (what's on Vercel)
 
-No Python backend: the exported JSON is copied into the site. Everything works except the live custom shock, which falls back to the nearest precomputed future.
+No Python backend: the site serves a committed snapshot of the exported JSON (`frontend/public/data`, refreshed by `run_all.sh`). Everything works except the live custom shock, which falls back to the nearest precomputed future.
+
+Vercel deploys it from GitHub on every push to `main` (settings in `vercel.json`). To build it locally:
 
 ```bash
-cd frontend && npm run build:static && npx vercel deploy dist-static --prod
+cd frontend && npm run build:static
 ```
 
 ### Self-checks

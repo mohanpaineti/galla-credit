@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "build:static": "tsc -b && VITE_STATIC=1 vite build --outDir dist-static && mkdir -p dist-static/data && cp ../data/api/*.json dist-static/data/"
+    "build:static": "tsc -b && VITE_STATIC=1 vite build --outDir dist-static"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
